@@ -1,0 +1,10 @@
+product,ucaas_partner_id,controlone_partner_id,ucaas_primary_tenant_id,controlone_primary_tenant_id,staxbill_id,hubspot_company_id,root_admin_email,partner_root_admin_first_name,partner_root_admin_last_name,missing_fields
+ucaas,2402,,,,,3880613032,tim@tctcs.com,Timothy,Chuinard,ucaas_primary_tenant_id; staxbill_id
+ucaas,154,,470,,,37106434,james@artechsolutions.com,James,Romp,staxbill_id
+,5109,,,,,17400000000,serg@bitgiants.com,Serg,Zwyagintes,product; controlone_partner_id; ucaas_primary_tenant_id; controlone_primary_tenant_id; staxbill_id
+,4325,7028099077706537491,,,11833964,10700000000,ccote@bluecactus.io,Chris,Cote,product; ucaas_primary_tenant_id; controlone_primary_tenant_id
+ucaas,2920,,14370,,,4824147876,brett@bluesparkdata.com,Brett,Burge,staxbill_id
+,2195,,,,,1798881567,clepere@catapulttechsolutions.com,Chris,Lepere,product; controlone_partner_id; ucaas_primary_tenant_id; controlone_primary_tenant_id; staxbill_id
+,1568,,,,,37065323,darren@coleman.biz,Darren,Coleman,product; controlone_partner_id; ucaas_primary_tenant_id; controlone_primary_tenant_id; staxbill_id
+,1322,,,,,501461719,hflournoy@computerexpertsgroup.com,Heather,Flournoy,product; controlone_partner_id; ucaas_primary_tenant_id; controlone_primary_tenant_id; staxbill_id
+,2126,,,,,2594143696,spyros.vutetakis@concise.com,Spyros,Vutetakis,product; controlone_partner_id; ucaas_primary_tenant_id; controlone_primary_tenant_id; staxbill_id
